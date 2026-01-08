@@ -1,11 +1,17 @@
-<div align="center">
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+# Hipopô 💸
 
-  <h1>Built with AI Studio</h2>
+Plataforma SaaS em Next.js para gestão de bots no Telegram.
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+## Funcionalidades
+- Dashboard financeiro
+- Listagem de bots ativos
+- Planos de assinatura flexíveis
+- Configurações de perfil e integrações
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Como rodar localmente
+1. Instale as dependências: `npm install`
+2. Inicie o servidor: `npm run dev`
+3. Acesse `http://localhost:3000`
 
-</div>
+Desenvolvido para alta performance e estética moderna.
